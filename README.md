@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Mohammad Alemrayat 👋
 
-<!--
-**mohammedalmrayat/mohammedalmrayat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate at **German Jordanian University (GJU)**, preparing for my study year in **Offenburg, Germany**.
+I'm interested in **Data Science, Machine Learning and Cloud Computing**.
 
-Here are some ideas to get you started:
+## 🎓 Education
+- **B.Sc. Computer Science** — German Jordanian University, Amman (2022 – expected 2027)
+- **Study year in Germany** — Hochschule Offenburg (2027)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+- **Programming:** Python, SQL, JavaScript, C#, C++
+- **Data & BI:** Power BI, DAX, Microsoft Excel, MySQL
+- **Cloud & Systems:** AWS, Linux
+
+## 📜 Certifications
+- Data Analysis and Power BI Reporting Program — Pavilion IT (2026)
+- AWS Academy Cloud Foundations — AWS Academy (2026)
+- Introduction to Data Science — Cisco Networking Academy (2026)
+
+## 📚 Relevant Coursework
+Data Mining · Machine Learning · Cloud Computing · Operating Systems · Systems Programming
+
+## 🌍 Languages
+Arabic (Native) · English (B2) · German (B1/B2)
+
+## 📫 Contact
+- Email: M.Alemrayat@gju.edu.jo
